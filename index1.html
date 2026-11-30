@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETRA Robot Mission Control</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Sky blue full-screen background under the navbar */
+        html, body {
+            min-height: 100vh;
+            background-color: #87ceeb;
+        }
+
+        /* Netra Navbar Container - Dark blue background */
+        .netra-navbar {
+            background-color: #0f172a;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 30px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            width: 100%;
+        }
+
+        /* Brand Section */
+        .netra-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .netra-logo-box {
+            background-color: #38bdf8;
+            color: #0f172a;
+            font-weight: bold;
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        .netra-brand-text h1 {
+            font-size: 22px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            line-height: 1.1;
+            color: #ffffff;
+        }
+
+        .netra-brand-text p {
+            font-size: 12px;
+            color: #94a3b8;
+            margin-top: 1px;
+        }
+
+        /* Navigation Links */
+        .netra-nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .netra-nav-links a {
+            color: #93c5fd;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .netra-nav-links a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        /* System Status Section */
+        .netra-status {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            color: #4ade80;
+        }
+
+        /* Status Dot */
+        .status-dot {
+            width: 9px;
+            height: 9px;
+            background-color: #22c55e;
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 0 6px #22c55e;
+        }
+
+        /* Dispatch Action Button */
+        .netra-dispatch-btn {
+            background-color: #facc15;
+            color: #0f172a;
+            border: none;
+            padding: 9px 18px;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .netra-dispatch-btn:hover {
+            background-color: #eab308;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Netra Website Header/Navbar Component -->
+    <header class="netra-navbar">
+        <!-- Brand -->
+        <div class="netra-brand">
+            <div class="netra-logo-box">N</div>
+            <div class="netra-brand-text">
+                <h1>NETRA</h1>
+                <p>Robot Mission Control</p>
+            </div>
+        </div>
+
+        <!-- Links -->
+        <nav class="netra-nav-links">
+            <a href="#dashboard">Dashboard</a>
+            <a href="#fleet">Fleet</a>
+            <a href="#telemetry">Telemetry</a>
+            <a href="#alerts">Alerts</a>
+        </nav>
+
+        <!-- Status -->
+        <div class="netra-status">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE &nbsp;|&nbsp;--:--:--
+        </div>
+
+        <!-- Button -->
+        <button class="netra-dispatch-btn">+Dispatch Mission</button>
+    </header>
+
+</body>
+</html>
+
